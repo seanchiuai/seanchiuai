@@ -46,3 +46,4 @@ AI generalist & engineer. Deep in agents, context engineering, and the Hermes / 
 ---
 
 📍 Fremont, CA · Always shipping.
+
